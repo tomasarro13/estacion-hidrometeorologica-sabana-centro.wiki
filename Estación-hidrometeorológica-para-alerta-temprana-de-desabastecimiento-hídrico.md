@@ -1,5 +1,4 @@
-# Estación hidrometeorológica para alerta temprana de desabastecimiento hídrico
-### Challenge #2 · Internet de las Cosas · Sabana Centro, Cundinamarca
+# Challenge #2 · Internet de las Cosas · Sabana Centro, Cundinamarca
 
 ---
 
